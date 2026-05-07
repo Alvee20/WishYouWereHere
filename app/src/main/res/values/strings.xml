@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Wish You Were Here</string>
+    <string name="lake_ledro">Lake Ledro</string>
+    <string name="yarra_river_walk">Yarra River Walk</string>
+    <string name="state_library">State Library Victoria</string>
+    <string name="southbank">Southbank Promenade</string>
+    <string name="city_italy">Trentino, Italy</string>
+    <string name="city_melbourne">Melbourne, VIC, Australia</string>
+    <string name="date_lake">20 June 2025</string>
+    <string name="date_yarra_day">10 March 2026</string>
+    <string name="date_library">5 February 2026</string>
+    <string name="date_southbank">15 April 2026</string>
+    <string name="detail_title">Location Details</string>
+    <string name="last_visited_label">Last Visited:</string>
+    <string name="city_label">Location:</string>
+    <string name="rating_label">Rating:</string>
+</resources>

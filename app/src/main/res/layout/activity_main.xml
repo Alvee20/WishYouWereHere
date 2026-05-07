@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="8dp">
+
+    <TableLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:stretchColumns="0,1">
+
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <LinearLayout
+                android:id="@+id/location1"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:padding="4dp"
+                android:clickable="true"
+                android:focusable="true">
+
+                <ImageView
+                    android:id="@+id/image1"
+                    style="@style/LocationImage"
+                    android:src="@drawable/lake_italy"
+                    android:contentDescription="@string/lake_ledro" />
+
+                <TextView
+                    android:id="@+id/title1"
+                    style="@style/LocationTitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/lake_ledro" />
+
+                <RatingBar
+                    android:id="@+id/rating1"
+                    style="?android:attr/ratingBarStyleSmall"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:numStars="5"
+                    android:rating="4.5"
+                    android:isIndicator="true" />
+            </LinearLayout>
+
+            <!-- Location 2: Yarra River Walk -->
+            <LinearLayout
+                android:id="@+id/location2"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:padding="4dp"
+                android:clickable="true"
+                android:focusable="true">
+
+                <ImageView
+                    android:id="@+id/image2"
+                    style="@style/LocationImage"
+                    android:src="@drawable/yarra_river_day"
+                    android:contentDescription="@string/yarra_river_walk" />
+
+                <TextView
+                    android:id="@+id/title2"
+                    style="@style/LocationTitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/yarra_river_walk" />
+
+                <RatingBar
+                    android:id="@+id/rating2"
+                    style="?android:attr/ratingBarStyleSmall"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:numStars="5"
+                    android:rating="4.0"
+                    android:isIndicator="true" />
+            </LinearLayout>
+        </TableRow>
+
+        <!-- Row 2: State Library and Southbank -->
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <!-- Location 3: State Library Victoria -->
+            <LinearLayout
+                android:id="@+id/location3"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:padding="4dp"
+                android:clickable="true"
+                android:focusable="true">
+
+                <ImageView
+                    android:id="@+id/image3"
+                    style="@style/LocationImage"
+                    android:src="@drawable/state_library"
+                    android:contentDescription="@string/state_library" />
+
+                <TextView
+                    android:id="@+id/title3"
+                    style="@style/LocationTitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/state_library" />
+
+                <RatingBar
+                    android:id="@+id/rating3"
+                    style="?android:attr/ratingBarStyleSmall"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:numStars="5"
+                    android:rating="5.0"
+                    android:isIndicator="true" />
+            </LinearLayout>
+
+            <!-- Location 4: Southbank Promenade -->
+            <LinearLayout
+                android:id="@+id/location4"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:padding="4dp"
+                android:clickable="true"
+                android:focusable="true">
+
+                <ImageView
+                    android:id="@+id/image4"
+                    style="@style/LocationImage"
+                    android:src="@drawable/yarra_river_night"
+                    android:contentDescription="@string/southbank" />
+
+                <TextView
+                    android:id="@+id/title4"
+                    style="@style/LocationTitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/southbank" />
+
+                <RatingBar
+                    android:id="@+id/rating4"
+                    style="?android:attr/ratingBarStyleSmall"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:numStars="5"
+                    android:rating="4.5"
+                    android:isIndicator="true" />
+            </LinearLayout>
+        </TableRow>
+
+    </TableLayout>
+</ScrollView>
